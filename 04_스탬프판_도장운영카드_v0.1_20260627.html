@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>스탬프판 + 도장 운영카드 · 광명 헌터즈</title>
+<style>
+:root{
+  --ink:#16261d;--moss:#2f6b4f;--moss-dk:#1f4a37;--gold:#b08a3e;
+  --parch:#f4efe2;--parch-dk:#e7ddc6;--line:#c9bd9f;--danger:#9a4a2f;
+  --b1:#b0843e;--b2:#5a8c4a;--b3:#3f8a6e;--b4:#3a6ea5;
+  --b5:#9a5a3a;--b6:#4a8a5a;--b7:#7a5a3a;--b8:#7a5aa6;
+}
+*{box-sizing:border-box;}
+body{font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);background:#cdbf9d;margin:0;padding:8mm;line-height:1.55;}
+.page{max-width:200mm;margin:0 auto 8mm;background:#fff;border-radius:6px;padding:13mm 14mm;}
+.header{background:radial-gradient(circle at 50% 25%,rgba(176,138,62,.16),transparent 55%),var(--moss-dk);
+  color:var(--parch);border-radius:6px;padding:9mm 8mm;text-align:center;margin-bottom:6mm;}
+.header .sigil{font-size:28pt;color:var(--gold);}
+.header .eyebrow{font-size:9pt;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:2mm 0;text-transform:uppercase;}
+.header h1{font-size:19pt;color:#fff;margin:0 0 2mm;line-height:1.25;}
+.header p{font-size:9.7pt;color:var(--parch-dk);margin:1mm 0;}
+.header .tag{margin-top:3mm;font-size:8.7pt;color:#fff;border:1px solid var(--gold);display:inline-block;padding:1.3mm 5mm;border-radius:20px;}
+h2.sec{font-size:14pt;color:#fff;background:var(--moss);margin:6mm 0 3mm;padding:2.6mm 5mm;border-radius:5px;}
+h3.sub{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm;color:var(--moss-dk);
+  border-left:4px solid var(--gold);padding-left:3mm;}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;margin:2mm 0 4mm;}
+th,td{border:1px solid var(--line);padding:2.5mm 3mm;text-align:left;vertical-align:top;}
+th{background:var(--parch-dk);color:var(--moss-dk);font-weight:700;}
+td.fill{background:#fffef9;height:9mm;}
+.booth-no{color:#fff;font-weight:700;text-align:center;white-space:nowrap;font-size:8.5pt;}
+.n1{background:var(--b1);}.n2{background:var(--b2);}.n3{background:var(--b3);}.n4{background:var(--b4);}
+.n5{background:var(--b5);}.n6{background:var(--b6);}.n7{background:var(--b7);}.n8{background:var(--b8);}
+.pw{font-weight:800;color:var(--danger);}
+.story{background:var(--parch-dk);border-left:4px solid var(--gold);border-radius:3px;
+  padding:3.5mm 4.5mm;font-size:9.6pt;margin:2mm 0;}
+.warn{background:#fdf3ef;border-left:4px solid var(--danger);border-radius:3px;
+  padding:3mm 4mm;font-size:9.2pt;color:#7a3520;margin:3mm 0;}
+.reward{background:var(--moss);color:#fff;border-radius:4px;padding:3mm 4mm;font-size:9.4pt;margin:2mm 0;}
+.lockbar{background:var(--danger);color:#fff;text-align:center;font-weight:800;
+  padding:2.5mm;border-radius:5px;margin-bottom:5mm;font-size:10pt;letter-spacing:.05em;}
+.ans{background:#fdf3ef;border:1.5px solid var(--danger);border-radius:4px;
+  padding:2mm 3mm;color:var(--danger);font-weight:800;display:inline-block;}
+.steps{list-style:none;padding:0;margin:2mm 0;}
+.steps li{display:flex;gap:3mm;margin-bottom:2.5mm;align-items:flex-start;}
+.steps li .num{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:var(--moss);
+  color:#fff;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center;}
+.steps li .tx{font-size:9.7pt;padding-top:.5mm;}
+.foot{margin-top:7mm;font-size:8.3pt;color:#7a6e54;border-top:1px solid var(--line);
+  padding-top:3mm;line-height:1.5;}
+.no-print{}
+@media print{
+  body{background:#fff;padding:0;}.page{margin:0;box-shadow:none;}
+  @page{size:A4;margin:12mm;}
+  .no-print{display:none !important;}
+}
+</style></head>
+<body><div style="padding:8mm"><div class="page"><div class="header"><div class="sigil">◬</div><p class="eyebrow">STAMP TOUR · 학생용 도장판</p><h1>소셜 이코노미 헌터즈 스탬프판</h1><p>8개 부스 도장을 모으세요!</p><p class="tag">v0.1</p></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin:4mm 0"><div style="border:2px solid var(--b1);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n1" style="margin:0 auto 2mm">1부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">광명동굴의 숨겨진 보물</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">협동조합</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b2);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n2" style="margin:0 auto 2mm">2부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">밤일마을 친환경 레스토랑</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">마을기업·로컬푸드</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b3);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n3" style="margin:0 auto 2mm">3부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">도덕산 캠핑장 그린 에코존</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">공정무역·환경</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b4);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n4" style="margin:0 auto 2mm">4부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">광명역 스마트 물류센터</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">자활기업</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b5);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n5" style="margin:0 auto 2mm">5부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">전통시장의 상생 경제</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">사회적기업</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b6);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n6" style="margin:0 auto 2mm">6부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">안양천 기후대응 숲</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">ESG·탄소중립</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b7);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n7" style="margin:0 auto 2mm">7부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">충현박물관의 선비 정신</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">대동법(역사 상생)</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div><div style="border:2px solid var(--b8);border-radius:8px;padding:5mm 3mm;text-align:center;min-height:34mm;display:flex;flex-direction:column;justify-content:center"><div class="bbadge n8" style="margin:0 auto 2mm">8부</div><div style="font-size:8.6pt;font-weight:700;color:var(--moss-dk)">자라라 센터의 미래</div><div style="font-size:7.8pt;color:#7a6e54;margin-top:1mm">글로벌·공유경제</div><div style="margin-top:3mm;width:18mm;height:18mm;border:2px dashed var(--line);border-radius:50%;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;font-size:7pt;color:#b8ad90">도장</div></div></div><div class="reward" style="text-align:center">🏆 8개 도장 완성 → '글로벌 소셜 헌터' 인증서 + 업사이클링 굿즈 획득!</div><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>3층 인스턴스 · 학생</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div><div class="page"><div class="header"><div class="sigil">◬</div><p class="eyebrow">STAMP OPS · 운영자용</p><h1>도장 운영 카드</h1><p>스탬프 지급 기준 · 부스 운영자용</p><p class="tag">v0.1</p></div><table><tr><th style="width:14mm">부스</th><th>도장 지급 조건</th><th style="width:28mm">유의</th></tr><tr><td class="booth-no n1">1부</td><td>자물쇠 정답(357) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n2">2부</td><td>자물쇠 정답(1245) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n3">3부</td><td>자물쇠 정답(0852) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n4">4부</td><td>자물쇠 정답(710) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n5">5부</td><td>자물쇠 정답(1473) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n6">6부</td><td>자물쇠 정답(5555) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n7">7부</td><td>자물쇠 정답(1920) 정확 입력 시 즉시 지급</td><td>오답 시 힌트 안내, 정답 직접 노출 금지</td></tr><tr><td class="booth-no n8">8부</td><td>체크섬 S=97 달성 확인 후 최종코드 입력 성공 시</td><td>도장 누락 점검(검산표 활용)</td></tr></table><div class="story">도장은 <b>성취의 증표</b>입니다. 정답을 맞힌 팀에게만 지급하되, 막힌 팀에는 힌트로 끝까지 도달하도록 돕습니다. (수학판의 '캐릭터 회복' 대신 도장이 진행 동력)</div><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>3층 인스턴스 · 운영자</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div></div></body></html>

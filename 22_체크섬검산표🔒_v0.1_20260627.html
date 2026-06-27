@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>체크섬 검산표 🔒 · 광명 헌터즈</title>
+<style>
+:root{
+  --ink:#16261d;--moss:#2f6b4f;--moss-dk:#1f4a37;--gold:#b08a3e;
+  --parch:#f4efe2;--parch-dk:#e7ddc6;--line:#c9bd9f;--danger:#9a4a2f;
+  --b1:#b0843e;--b2:#5a8c4a;--b3:#3f8a6e;--b4:#3a6ea5;
+  --b5:#9a5a3a;--b6:#4a8a5a;--b7:#7a5a3a;--b8:#7a5aa6;
+}
+*{box-sizing:border-box;}
+body{font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);background:#cdbf9d;margin:0;padding:8mm;line-height:1.55;}
+.page{max-width:200mm;margin:0 auto 8mm;background:#fff;border-radius:6px;padding:13mm 14mm;}
+.header{background:radial-gradient(circle at 50% 25%,rgba(176,138,62,.16),transparent 55%),var(--moss-dk);
+  color:var(--parch);border-radius:6px;padding:9mm 8mm;text-align:center;margin-bottom:6mm;}
+.header .sigil{font-size:28pt;color:var(--gold);}
+.header .eyebrow{font-size:9pt;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:2mm 0;text-transform:uppercase;}
+.header h1{font-size:19pt;color:#fff;margin:0 0 2mm;line-height:1.25;}
+.header p{font-size:9.7pt;color:var(--parch-dk);margin:1mm 0;}
+.header .tag{margin-top:3mm;font-size:8.7pt;color:#fff;border:1px solid var(--gold);display:inline-block;padding:1.3mm 5mm;border-radius:20px;}
+h2.sec{font-size:14pt;color:#fff;background:var(--moss);margin:6mm 0 3mm;padding:2.6mm 5mm;border-radius:5px;}
+h3.sub{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm;color:var(--moss-dk);
+  border-left:4px solid var(--gold);padding-left:3mm;}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;margin:2mm 0 4mm;}
+th,td{border:1px solid var(--line);padding:2.5mm 3mm;text-align:left;vertical-align:top;}
+th{background:var(--parch-dk);color:var(--moss-dk);font-weight:700;}
+td.fill{background:#fffef9;height:9mm;}
+.booth-no{color:#fff;font-weight:700;text-align:center;white-space:nowrap;font-size:8.5pt;}
+.n1{background:var(--b1);}.n2{background:var(--b2);}.n3{background:var(--b3);}.n4{background:var(--b4);}
+.n5{background:var(--b5);}.n6{background:var(--b6);}.n7{background:var(--b7);}.n8{background:var(--b8);}
+.pw{font-weight:800;color:var(--danger);}
+.story{background:var(--parch-dk);border-left:4px solid var(--gold);border-radius:3px;
+  padding:3.5mm 4.5mm;font-size:9.6pt;margin:2mm 0;}
+.warn{background:#fdf3ef;border-left:4px solid var(--danger);border-radius:3px;
+  padding:3mm 4mm;font-size:9.2pt;color:#7a3520;margin:3mm 0;}
+.reward{background:var(--moss);color:#fff;border-radius:4px;padding:3mm 4mm;font-size:9.4pt;margin:2mm 0;}
+.lockbar{background:var(--danger);color:#fff;text-align:center;font-weight:800;
+  padding:2.5mm;border-radius:5px;margin-bottom:5mm;font-size:10pt;letter-spacing:.05em;}
+.ans{background:#fdf3ef;border:1.5px solid var(--danger);border-radius:4px;
+  padding:2mm 3mm;color:var(--danger);font-weight:800;display:inline-block;}
+.steps{list-style:none;padding:0;margin:2mm 0;}
+.steps li{display:flex;gap:3mm;margin-bottom:2.5mm;align-items:flex-start;}
+.steps li .num{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:var(--moss);
+  color:#fff;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center;}
+.steps li .tx{font-size:9.7pt;padding-top:.5mm;}
+.foot{margin-top:7mm;font-size:8.3pt;color:#7a6e54;border-top:1px solid var(--line);
+  padding-top:3mm;line-height:1.5;}
+.no-print{}
+@media print{
+  body{background:#fff;padding:0;}.page{margin:0;box-shadow:none;}
+  @page{size:A4;margin:12mm;}
+  .no-print{display:none !important;}
+}
+</style></head>
+<body><div class="lockbar">🔒 운영자 전용 · 학생 배포 금지</div><div class="header"><div class="sigil">🔒</div><p class="eyebrow">CHECKSUM AUDIT · 운영자</p><h1>체크섬 검산표</h1><p>최종 무결성 검증 · 도장 누락 추적</p><p class="tag">v0.1 · 운영자 전용 · 신규</p></div><div class="page"><div class="warn">🔒 이 표는 최종 정답 검증용입니다. <b>학생 배포 금지.</b> 학생의 체크섬이 97이 안 나오면, 아래 기준값과 대조해 누락·오답 부스를 찾으세요.</div><table><tr><th style="width:16mm">부스</th><th style="width:26mm">정답</th><th>자릿수 합 (기여값)</th></tr><tr><td class="booth-no n1">1부</td><td><span class="ans">357</span></td><td>3 + 5 + 7 = <b>15</b></td></tr><tr><td class="booth-no n2">2부</td><td><span class="ans">1245</span></td><td>1 + 2 + 4 + 5 = <b>12</b></td></tr><tr><td class="booth-no n3">3부</td><td><span class="ans">0852</span></td><td>0 + 8 + 5 + 2 = <b>15</b></td></tr><tr><td class="booth-no n4">4부</td><td><span class="ans">710</span></td><td>7 + 1 + 0 = <b>8</b></td></tr><tr><td class="booth-no n5">5부</td><td><span class="ans">1473</span></td><td>1 + 4 + 7 + 3 = <b>15</b></td></tr><tr><td class="booth-no n6">6부</td><td><span class="ans">5555</span></td><td>5 + 5 + 5 + 5 = <b>20</b></td></tr><tr><td class="booth-no n7">7부</td><td><span class="ans">1920</span></td><td>1 + 9 + 2 + 0 = <b>12</b></td></tr><tr><td colspan="2" style="text-align:right;font-weight:800">마스터 체크섬 S =</td><td style="font-weight:800;color:var(--danger);font-size:11pt">97</td></tr></table><div class="story"><b>검증 흐름</b><br>① 학생이 7부스 도장(정답)을 모은다 → ② 각 정답의 자릿수 합을 구한다 → ③ 7개를 더해 <b>97</b>이 나오면 통과 → ④ 상생의 문에 최종코드 <span class="ans">2026</span> 입력.</div><div class="warn">⚠ 체크섬(97)과 최종코드(2026)는 직접 산술 연결 없음. 체크섬='누락 검증', 최종코드='서사 의미'로 역할 분리(승인된 설계).</div><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>3층 인스턴스 · 운영자</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div></body></html>

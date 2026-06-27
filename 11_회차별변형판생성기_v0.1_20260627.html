@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>회차별 변형판 생성기 · 광명 헌터즈</title>
+<style>
+:root{
+  --ink:#16261d;--moss:#2f6b4f;--moss-dk:#1f4a37;--gold:#b08a3e;
+  --parch:#f4efe2;--parch-dk:#e7ddc6;--line:#c9bd9f;--danger:#9a4a2f;
+  --b1:#b0843e;--b2:#5a8c4a;--b3:#3f8a6e;--b4:#3a6ea5;
+  --b5:#9a5a3a;--b6:#4a8a5a;--b7:#7a5a3a;--b8:#7a5aa6;
+}
+*{box-sizing:border-box;}
+body{font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);background:#cdbf9d;margin:0;padding:8mm;line-height:1.55;}
+.page{max-width:200mm;margin:0 auto 8mm;background:#fff;border-radius:6px;padding:13mm 14mm;}
+.header{background:radial-gradient(circle at 50% 25%,rgba(176,138,62,.16),transparent 55%),var(--moss-dk);
+  color:var(--parch);border-radius:6px;padding:9mm 8mm;text-align:center;margin-bottom:6mm;}
+.header .sigil{font-size:28pt;color:var(--gold);}
+.header .eyebrow{font-size:9pt;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:2mm 0;text-transform:uppercase;}
+.header h1{font-size:19pt;color:#fff;margin:0 0 2mm;line-height:1.25;}
+.header p{font-size:9.7pt;color:var(--parch-dk);margin:1mm 0;}
+.header .tag{margin-top:3mm;font-size:8.7pt;color:#fff;border:1px solid var(--gold);display:inline-block;padding:1.3mm 5mm;border-radius:20px;}
+h2.sec{font-size:14pt;color:#fff;background:var(--moss);margin:6mm 0 3mm;padding:2.6mm 5mm;border-radius:5px;}
+h3.sub{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm;color:var(--moss-dk);
+  border-left:4px solid var(--gold);padding-left:3mm;}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;margin:2mm 0 4mm;}
+th,td{border:1px solid var(--line);padding:2.5mm 3mm;text-align:left;vertical-align:top;}
+th{background:var(--parch-dk);color:var(--moss-dk);font-weight:700;}
+td.fill{background:#fffef9;height:9mm;}
+.booth-no{color:#fff;font-weight:700;text-align:center;white-space:nowrap;font-size:8.5pt;}
+.n1{background:var(--b1);}.n2{background:var(--b2);}.n3{background:var(--b3);}.n4{background:var(--b4);}
+.n5{background:var(--b5);}.n6{background:var(--b6);}.n7{background:var(--b7);}.n8{background:var(--b8);}
+.pw{font-weight:800;color:var(--danger);}
+.story{background:var(--parch-dk);border-left:4px solid var(--gold);border-radius:3px;
+  padding:3.5mm 4.5mm;font-size:9.6pt;margin:2mm 0;}
+.warn{background:#fdf3ef;border-left:4px solid var(--danger);border-radius:3px;
+  padding:3mm 4mm;font-size:9.2pt;color:#7a3520;margin:3mm 0;}
+.reward{background:var(--moss);color:#fff;border-radius:4px;padding:3mm 4mm;font-size:9.4pt;margin:2mm 0;}
+.lockbar{background:var(--danger);color:#fff;text-align:center;font-weight:800;
+  padding:2.5mm;border-radius:5px;margin-bottom:5mm;font-size:10pt;letter-spacing:.05em;}
+.ans{background:#fdf3ef;border:1.5px solid var(--danger);border-radius:4px;
+  padding:2mm 3mm;color:var(--danger);font-weight:800;display:inline-block;}
+.steps{list-style:none;padding:0;margin:2mm 0;}
+.steps li{display:flex;gap:3mm;margin-bottom:2.5mm;align-items:flex-start;}
+.steps li .num{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:var(--moss);
+  color:#fff;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center;}
+.steps li .tx{font-size:9.7pt;padding-top:.5mm;}
+.foot{margin-top:7mm;font-size:8.3pt;color:#7a6e54;border-top:1px solid var(--line);
+  padding-top:3mm;line-height:1.5;}
+.no-print{}
+@media print{
+  body{background:#fff;padding:0;}.page{margin:0;box-shadow:none;}
+  @page{size:A4;margin:12mm;}
+  .no-print{display:none !important;}
+}
+#tbl input{font-size:10pt}.panel{background:var(--parch);border:1.5px solid var(--gold);border-radius:6px;padding:5mm;margin:3mm 0}</style></head>
+<body><div class="header"><div class="sigil">◬</div><p class="eyebrow">ROUND VARIANT · 운영자</p><h1>회차별 변형판 + 체크섬 재계산기</h1><p>비밀번호를 바꾸면 체크섬이 자동 갱신</p><p class="tag">v0.1 · 인터랙티브</p></div><div class="page"><div class="warn no-print">🔄 회차마다 부스 비밀번호를 바꿔도, 7부스 자릿수합의 총합이 <b>97</b>이 되도록 유지하면 기존 메커니즘이 그대로 작동합니다. 아래에서 값을 바꾸면 합계가 즉시 갱신됩니다.</div><table id="tbl"><thead><tr><th style="width:14mm">부스</th><th>부스명</th><th style="width:30mm">비밀번호</th><th style="width:22mm">자릿수합</th></tr></thead><tbody><tr data-no="1"><td class="booth-no n1">1부</td><td>광명동굴의 숨겨진 보물</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr><tr data-no="2"><td class="booth-no n2">2부</td><td>밤일마을 친환경 레스토랑</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr><tr data-no="3"><td class="booth-no n3">3부</td><td>도덕산 캠핑장 그린 에코존</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr><tr data-no="4"><td class="booth-no n4">4부</td><td>광명역 스마트 물류센터</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr><tr data-no="5"><td class="booth-no n5">5부</td><td>전통시장의 상생 경제</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr><tr data-no="6"><td class="booth-no n6">6부</td><td>안양천 기후대응 숲</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr><tr data-no="7"><td class="booth-no n7">7부</td><td>충현박물관의 선비 정신</td><td><input class="code" style="width:24mm;padding:1.5mm;border:1px solid var(--line);border-radius:3px" oninput="recalc()"></td><td class="ds" style="text-align:center;font-weight:700">0</td></tr></tbody></table><div class="panel"><div style="font-size:11pt;font-weight:800;color:var(--moss-dk)">마스터 체크섬 S = <span id="sum">0</span></div><div id="chkBadge" style="font-size:9.5pt;margin-top:2mm"></div><div id="warn" style="font-size:8.8pt;color:#7a6e54;margin-top:1mm"></div></div><button class="no-print" onclick="loadPreset()" style="background:var(--moss);color:#fff;border:none;border-radius:5px;padding:2.5mm 6mm;font-size:9.5pt;cursor:pointer">기본값(정본) 불러오기</button><p style="font-size:8.5pt;color:#7a6e54;margin-top:3mm">💡 인쇄(Ctrl+P) 시 버튼·경고는 숨겨집니다.</p><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>3층 인스턴스 · 운영자</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div><script>
+    function digitSum(s){return s.split('').reduce((a,c)=>a+(/[0-9]/.test(c)?+c:0),0);}
+    function recalc(){
+      let rows=document.querySelectorAll('#tbl tbody tr');let total=0;let warn=[];
+      rows.forEach(r=>{
+        let code=r.querySelector('.code').value.trim();
+        let ds=code?digitSum(code):0;
+        r.querySelector('.ds').textContent=ds;
+        total+=ds;
+        if(code && !/^[0-9]+$/.test(code)) warn.push(r.dataset.no+'부: 숫자만 입력');
+      });
+      document.getElementById('sum').textContent=total;
+      let badge=document.getElementById('chkBadge');
+      if(total===97){badge.textContent='✓ 체크섬 97 — 기존 정본과 일치';badge.style.color='#2f6b4f';}
+      else{badge.textContent='⚠ 체크섬 '+total+' — 97과 다름. 회차 변형 시 7부스 합이 97이 되도록 조정 권장';badge.style.color='#9a4a2f';}
+      document.getElementById('warn').innerHTML=warn.length?('⚠ '+warn.join(' / ')):'입력 정상';
+    }
+    function loadPreset(){
+      let p=[{"no": 1, "name": "광명동굴의 숨겨진 보물", "code": "357"}, {"no": 2, "name": "밤일마을 친환경 레스토랑", "code": "1245"}, {"no": 3, "name": "도덕산 캠핑장 그린 에코존", "code": "0852"}, {"no": 4, "name": "광명역 스마트 물류센터", "code": "710"}, {"no": 5, "name": "전통시장의 상생 경제", "code": "1473"}, {"no": 6, "name": "안양천 기후대응 숲", "code": "5555"}, {"no": 7, "name": "충현박물관의 선비 정신", "code": "1920"}];let rows=document.querySelectorAll('#tbl tbody tr');
+      rows.forEach((r,i)=>{if(p[i])r.querySelector('.code').value=p[i].code;});
+      recalc();
+    }
+    window.addEventListener('DOMContentLoaded',loadPreset);
+    </script></body></html>

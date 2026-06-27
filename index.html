@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>전체 키트 안내서 · 광명 헌터즈</title>
+<style>
+:root{
+  --ink:#16261d;--moss:#2f6b4f;--moss-dk:#1f4a37;--gold:#b08a3e;
+  --parch:#f4efe2;--parch-dk:#e7ddc6;--line:#c9bd9f;--danger:#9a4a2f;
+  --b1:#b0843e;--b2:#5a8c4a;--b3:#3f8a6e;--b4:#3a6ea5;
+  --b5:#9a5a3a;--b6:#4a8a5a;--b7:#7a5a3a;--b8:#7a5aa6;
+}
+*{box-sizing:border-box;}
+body{font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);background:#cdbf9d;margin:0;padding:8mm;line-height:1.55;}
+.page{max-width:200mm;margin:0 auto 8mm;background:#fff;border-radius:6px;padding:13mm 14mm;}
+.header{background:radial-gradient(circle at 50% 25%,rgba(176,138,62,.16),transparent 55%),var(--moss-dk);
+  color:var(--parch);border-radius:6px;padding:9mm 8mm;text-align:center;margin-bottom:6mm;}
+.header .sigil{font-size:28pt;color:var(--gold);}
+.header .eyebrow{font-size:9pt;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:2mm 0;text-transform:uppercase;}
+.header h1{font-size:19pt;color:#fff;margin:0 0 2mm;line-height:1.25;}
+.header p{font-size:9.7pt;color:var(--parch-dk);margin:1mm 0;}
+.header .tag{margin-top:3mm;font-size:8.7pt;color:#fff;border:1px solid var(--gold);display:inline-block;padding:1.3mm 5mm;border-radius:20px;}
+h2.sec{font-size:14pt;color:#fff;background:var(--moss);margin:6mm 0 3mm;padding:2.6mm 5mm;border-radius:5px;}
+h3.sub{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm;color:var(--moss-dk);
+  border-left:4px solid var(--gold);padding-left:3mm;}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;margin:2mm 0 4mm;}
+th,td{border:1px solid var(--line);padding:2.5mm 3mm;text-align:left;vertical-align:top;}
+th{background:var(--parch-dk);color:var(--moss-dk);font-weight:700;}
+td.fill{background:#fffef9;height:9mm;}
+.booth-no{color:#fff;font-weight:700;text-align:center;white-space:nowrap;font-size:8.5pt;}
+.n1{background:var(--b1);}.n2{background:var(--b2);}.n3{background:var(--b3);}.n4{background:var(--b4);}
+.n5{background:var(--b5);}.n6{background:var(--b6);}.n7{background:var(--b7);}.n8{background:var(--b8);}
+.pw{font-weight:800;color:var(--danger);}
+.story{background:var(--parch-dk);border-left:4px solid var(--gold);border-radius:3px;
+  padding:3.5mm 4.5mm;font-size:9.6pt;margin:2mm 0;}
+.warn{background:#fdf3ef;border-left:4px solid var(--danger);border-radius:3px;
+  padding:3mm 4mm;font-size:9.2pt;color:#7a3520;margin:3mm 0;}
+.reward{background:var(--moss);color:#fff;border-radius:4px;padding:3mm 4mm;font-size:9.4pt;margin:2mm 0;}
+.lockbar{background:var(--danger);color:#fff;text-align:center;font-weight:800;
+  padding:2.5mm;border-radius:5px;margin-bottom:5mm;font-size:10pt;letter-spacing:.05em;}
+.ans{background:#fdf3ef;border:1.5px solid var(--danger);border-radius:4px;
+  padding:2mm 3mm;color:var(--danger);font-weight:800;display:inline-block;}
+.steps{list-style:none;padding:0;margin:2mm 0;}
+.steps li{display:flex;gap:3mm;margin-bottom:2.5mm;align-items:flex-start;}
+.steps li .num{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:var(--moss);
+  color:#fff;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center;}
+.steps li .tx{font-size:9.7pt;padding-top:.5mm;}
+.foot{margin-top:7mm;font-size:8.3pt;color:#7a6e54;border-top:1px solid var(--line);
+  padding-top:3mm;line-height:1.5;}
+.no-print{}
+@media print{
+  body{background:#fff;padding:0;}.page{margin:0;box-shadow:none;}
+  @page{size:A4;margin:12mm;}
+  .no-print{display:none !important;}
+}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:3mm 0}
+a.card{display:block;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);
+  border-radius:7px;padding:4mm 5mm;background:#fff;transition:.15s}
+a.card:hover{box-shadow:0 4px 14px rgba(0,0,0,.16);transform:translateY(-2px);border-color:var(--gold)}
+.card .num{font-size:8.5pt;color:var(--gold);font-weight:700}
+.card .ttl{font-size:11pt;font-weight:800;color:var(--moss-dk);margin:1mm 0}
+.card .desc{font-size:8.8pt;color:#5a6e60}
+.card .who{display:inline-block;background:var(--parch-dk);border-radius:12px;
+  padding:.6mm 3mm;font-size:7.8pt;color:var(--moss-dk);margin-top:2mm}
+.lockmark{color:var(--danger);font-weight:800}
+.nav{text-align:center;margin:4mm 0}
+.nav a{display:inline-block;background:var(--moss);color:#fff;text-decoration:none;
+  border-radius:20px;padding:1.5mm 5mm;font-size:8.7pt;margin:1mm}
+</style></head>
+<body><div class="header"><div class="sigil">◬</div><p class="eyebrow">ESCAPE KIT · 마스터 인덱스</p><h1>광명 소셜 이코노미 헌터즈<br>전체 키트 안내서</h1><p>8부스 스탬프 투어 · 사회적경제 방탈출 · 운영 키트 20종</p><p class="tag">v0.1 · 20260627 · 추정된 전이(Gentner)</p></div><div class="page"><div class="story">📂 <b>사용법</b> — 모든 파일은 <b>같은 폴더</b>에 두어야 링크가 작동합니다. 인쇄는 각 문서에서 Ctrl+P(배경 그래픽 옵션 켜기 권장). <span class="lockmark">🔒</span> 표시 문서는 정답 포함 — 학생 배포 금지.</div><div class="nav"><a href="#s0">1단계 · 설계</a><a href="#s1">2단계 · 운영 인쇄물</a><a href="#s2">3단계 · 연출</a><a href="#s3">4단계 · 운영 관리</a><a href="#s4">신규 · 8부스 고유</a></div><h2 class="sec" id="s0">1단계 · 설계</h2><div class="grid"><a class="card" href="07_부스별설치도🔒_v0.1_20260627.html"><div class="num">07번</div><div class="ttl">부스별 설치도 <span class="lockmark">🔒</span></div><div class="desc">8부스 문제·정답·트리거 한눈에</div><span class="who">운영자</span></a><a class="card" href="08_서사설계문서_v0.1_20260627.html"><div class="num">08번</div><div class="ttl">서사 설계 문서</div><div class="desc">로그라인·주제·서사 정당화</div><span class="who">설계</span></a><a class="card" href="12_퍼즐난이도곡선표_v0.1_20260627.html"><div class="num">12번</div><div class="ttl">퍼즐 난이도 곡선표</div><div class="desc">난이도·몰입 흐름·조절 레버</div><span class="who">설계</span></a><a class="card" href="13_메커니즘교육목표매핑표_v0.1_20260627.html"><div class="num">13번</div><div class="ttl">메커니즘 교육목표 매핑표</div><div class="desc">개념↔메커니즘·성취기준</div><span class="who">교사</span></a></div><h2 class="sec" id="s1">2단계 · 운영 인쇄물</h2><div class="grid"><a class="card" href="01_부스미션카드_학생용_v0.1_20260627.html"><div class="num">01번</div><div class="ttl">부스 미션 카드(학생용)</div><div class="desc">8부스 미션 카드 (A5)</div><span class="who">학생</span></a><a class="card" href="02_부스별힌트카드_v0.1_20260627.html"><div class="num">02번</div><div class="ttl">부스별 힌트 카드</div><div class="desc">3단계 봉인 힌트</div><span class="who">운영자</span></a><a class="card" href="03_헌터즈워크시트_v0.1_20260627.html"><div class="num">03번</div><div class="ttl">헌터즈 워크시트</div><div class="desc">계산·기록용</div><span class="who">학생</span></a><a class="card" href="04_스탬프판_도장운영카드_v0.1_20260627.html"><div class="num">04번</div><div class="ttl">스탬프판 + 도장 운영카드</div><div class="desc">도장판 + 지급 기준</div><span class="who">학생/운영자</span></a><a class="card" href="05_운영자가이드🔒_v0.1_20260627.html"><div class="num">05번</div><div class="ttl">운영자 가이드 <span class="lockmark">🔒</span></div><div class="desc">정답·개입·대응 총괄</div><span class="who">운영자</span></a><a class="card" href="06_자료준비체크리스트_v0.1_20260627.html"><div class="num">06번</div><div class="ttl">자료 준비 체크리스트</div><div class="desc">교구·인쇄·공간 점검</div><span class="who">운영자</span></a><a class="card" href="09_미션안내대본_v0.1_20260627.html"><div class="num">09번</div><div class="ttl">미션 안내 대본</div><div class="desc">현판·미션지 문구</div><span class="who">운영자</span></a></div><h2 class="sec" id="s2">3단계 · 연출</h2><div class="grid"><a class="card" href="14_사운드큐시트_v0.1_20260627.html"><div class="num">14번</div><div class="ttl">사운드 큐시트</div><div class="desc">음향 큐·외주 사양</div><span class="who">제작사양</span></a></div><h2 class="sec" id="s3">4단계 · 운영 관리</h2><div class="grid"><a class="card" href="11_회차별변형판생성기_v0.1_20260627.html"><div class="num">11번</div><div class="ttl">회차별 변형판 생성기</div><div class="desc">값 변경→체크섬 자동 갱신</div><span class="who">운영자</span></a><a class="card" href="17_예약인원배정표_v0.1_20260627.html"><div class="num">17번</div><div class="ttl">예약·인원 배정표</div><div class="desc">스케줄·팀·배치</div><span class="who">운영자</span></a><a class="card" href="18_안전점검일지_v0.1_20260627.html"><div class="num">18번</div><div class="ttl">안전 점검 일지</div><div class="desc">전·중·후 안전</div><span class="who">운영자</span></a><a class="card" href="19_피드백수집지_운영개선로그_v0.1_20260627.html"><div class="num">19번</div><div class="ttl">피드백 + 개선 로그</div><div class="desc">학생 피드백·3층 진단</div><span class="who">학생/운영자</span></a></div><h2 class="sec" id="s4">신규 · 8부스 고유</h2><div class="grid"><a class="card" href="20_부스간이동안내도_v0.1_20260627.html"><div class="num">20번</div><div class="ttl">부스간 이동 안내도</div><div class="desc">순회 동선</div><span class="who">운영자/학생</span></a><a class="card" href="21_스탬프투어진행판_v0.1_20260627.html"><div class="num">21번</div><div class="ttl">스탬프 투어 진행판</div><div class="desc">대형 도장판</div><span class="who">학생</span></a><a class="card" href="22_체크섬검산표🔒_v0.1_20260627.html"><div class="num">22번</div><div class="ttl">체크섬 검산표 <span class="lockmark">🔒</span></div><div class="desc">최종 무결성 검증</div><span class="who">운영자</span></a></div><h2 class="sec">전체 구성 요약</h2><div class="story">총 <b>19종</b> + 안내서. 🔒 정답 포함(3종): 07·05·22 + 부분노출(08·09·11). 제외: 음성대본(캐릭터 없음). 보류: 조명·영상(연출 구체화 시).</div><div class="warn">검증 범위 — 광명 헌터즈 설계서 v0.1 + escape-kit-pipeline 스킬 기반. <b>추정된 전이</b>(수학 1사례→8부스 사회판, 미검증). 시간·인원은 표준값(미정). 실제 체감 난이도·안전은 파일럿에서 보정하며 현장 판단이 우선합니다.</div><div class="story">🔌 <b>외부 영역</b> — 음원·영상·조명 실물 제작, 교구 fabrication, 물리 공간 세팅, GitHub 업로드는 이 키트 범위 밖입니다(사양·묶음 준비까지).</div><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>마스터 인덱스</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div></body></html>

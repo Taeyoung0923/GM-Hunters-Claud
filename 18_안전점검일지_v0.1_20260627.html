@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>안전 점검 일지 · 광명 헌터즈</title>
+<style>
+:root{
+  --ink:#16261d;--moss:#2f6b4f;--moss-dk:#1f4a37;--gold:#b08a3e;
+  --parch:#f4efe2;--parch-dk:#e7ddc6;--line:#c9bd9f;--danger:#9a4a2f;
+  --b1:#b0843e;--b2:#5a8c4a;--b3:#3f8a6e;--b4:#3a6ea5;
+  --b5:#9a5a3a;--b6:#4a8a5a;--b7:#7a5a3a;--b8:#7a5aa6;
+}
+*{box-sizing:border-box;}
+body{font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);background:#cdbf9d;margin:0;padding:8mm;line-height:1.55;}
+.page{max-width:200mm;margin:0 auto 8mm;background:#fff;border-radius:6px;padding:13mm 14mm;}
+.header{background:radial-gradient(circle at 50% 25%,rgba(176,138,62,.16),transparent 55%),var(--moss-dk);
+  color:var(--parch);border-radius:6px;padding:9mm 8mm;text-align:center;margin-bottom:6mm;}
+.header .sigil{font-size:28pt;color:var(--gold);}
+.header .eyebrow{font-size:9pt;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:2mm 0;text-transform:uppercase;}
+.header h1{font-size:19pt;color:#fff;margin:0 0 2mm;line-height:1.25;}
+.header p{font-size:9.7pt;color:var(--parch-dk);margin:1mm 0;}
+.header .tag{margin-top:3mm;font-size:8.7pt;color:#fff;border:1px solid var(--gold);display:inline-block;padding:1.3mm 5mm;border-radius:20px;}
+h2.sec{font-size:14pt;color:#fff;background:var(--moss);margin:6mm 0 3mm;padding:2.6mm 5mm;border-radius:5px;}
+h3.sub{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm;color:var(--moss-dk);
+  border-left:4px solid var(--gold);padding-left:3mm;}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;margin:2mm 0 4mm;}
+th,td{border:1px solid var(--line);padding:2.5mm 3mm;text-align:left;vertical-align:top;}
+th{background:var(--parch-dk);color:var(--moss-dk);font-weight:700;}
+td.fill{background:#fffef9;height:9mm;}
+.booth-no{color:#fff;font-weight:700;text-align:center;white-space:nowrap;font-size:8.5pt;}
+.n1{background:var(--b1);}.n2{background:var(--b2);}.n3{background:var(--b3);}.n4{background:var(--b4);}
+.n5{background:var(--b5);}.n6{background:var(--b6);}.n7{background:var(--b7);}.n8{background:var(--b8);}
+.pw{font-weight:800;color:var(--danger);}
+.story{background:var(--parch-dk);border-left:4px solid var(--gold);border-radius:3px;
+  padding:3.5mm 4.5mm;font-size:9.6pt;margin:2mm 0;}
+.warn{background:#fdf3ef;border-left:4px solid var(--danger);border-radius:3px;
+  padding:3mm 4mm;font-size:9.2pt;color:#7a3520;margin:3mm 0;}
+.reward{background:var(--moss);color:#fff;border-radius:4px;padding:3mm 4mm;font-size:9.4pt;margin:2mm 0;}
+.lockbar{background:var(--danger);color:#fff;text-align:center;font-weight:800;
+  padding:2.5mm;border-radius:5px;margin-bottom:5mm;font-size:10pt;letter-spacing:.05em;}
+.ans{background:#fdf3ef;border:1.5px solid var(--danger);border-radius:4px;
+  padding:2mm 3mm;color:var(--danger);font-weight:800;display:inline-block;}
+.steps{list-style:none;padding:0;margin:2mm 0;}
+.steps li{display:flex;gap:3mm;margin-bottom:2.5mm;align-items:flex-start;}
+.steps li .num{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:var(--moss);
+  color:#fff;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center;}
+.steps li .tx{font-size:9.7pt;padding-top:.5mm;}
+.foot{margin-top:7mm;font-size:8.3pt;color:#7a6e54;border-top:1px solid var(--line);
+  padding-top:3mm;line-height:1.5;}
+.no-print{}
+@media print{
+  body{background:#fff;padding:0;}.page{margin:0;box-shadow:none;}
+  @page{size:A4;margin:12mm;}
+  .no-print{display:none !important;}
+}
+h2.sec{background:var(--danger)}</style></head>
+<body><div class="header"><div class="sigil">⚠</div><p class="eyebrow">SAFETY LOG · 운영자</p><h1>안전 점검 일지</h1><p>운영 전·중·후 안전 점검</p><p class="tag">v0.1</p></div><div class="page"><h2 class="sec">① 운영 전 점검</h2><label style="display:block;font-size:9.4pt;margin-bottom:1.8mm"><input type="checkbox"> 8개 부스 동선 — 걸려 넘어질 요소 제거</label><label style="display:block;font-size:9.4pt;margin-bottom:1.8mm"><input type="checkbox"> 자물쇠·금고 모서리·끼임 위험 점검</label><label style="display:block;font-size:9.4pt;margin-bottom:1.8mm"><input type="checkbox"> 소품(거울·UV펜) 안전 상태</label><label style="display:block;font-size:9.4pt;margin-bottom:1.8mm"><input type="checkbox"> 부스 간 이동 통로 폭 확보</label><label style="display:block;font-size:9.4pt;margin-bottom:1.8mm"><input type="checkbox"> 비상구·구급함 위치 확인</label><h2 class="sec">② 운영 중 모니터링</h2><table><tr><th>시각</th><th>부스</th><th>특이사항</th><th>조치</th></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></table><div class="warn"><b>⛔ 즉시 중단 기준</b> — 학생 부상, 소품 파손으로 인한 위험, 부스 과밀로 인한 안전 위협 시 즉시 진행 중단·대피.</div><h2 class="sec">③ 마감 + 서명</h2><table><tr><th style="width:30mm">항목</th><th>내용</th></tr><tr><td>사고 발생 여부</td><td class="fill"></td></tr><tr><td>운영자 서명</td><td class="fill"></td></tr><tr><td>점검 일시</td><td class="fill"></td></tr></table><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>3층 인스턴스 · 운영자</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div></body></html>

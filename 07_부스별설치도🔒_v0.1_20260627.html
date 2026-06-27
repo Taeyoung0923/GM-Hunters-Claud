@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>부스별 설치도 🔒 · 광명 헌터즈</title>
+<style>
+:root{
+  --ink:#16261d;--moss:#2f6b4f;--moss-dk:#1f4a37;--gold:#b08a3e;
+  --parch:#f4efe2;--parch-dk:#e7ddc6;--line:#c9bd9f;--danger:#9a4a2f;
+  --b1:#b0843e;--b2:#5a8c4a;--b3:#3f8a6e;--b4:#3a6ea5;
+  --b5:#9a5a3a;--b6:#4a8a5a;--b7:#7a5a3a;--b8:#7a5aa6;
+}
+*{box-sizing:border-box;}
+body{font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);background:#cdbf9d;margin:0;padding:8mm;line-height:1.55;}
+.page{max-width:200mm;margin:0 auto 8mm;background:#fff;border-radius:6px;padding:13mm 14mm;}
+.header{background:radial-gradient(circle at 50% 25%,rgba(176,138,62,.16),transparent 55%),var(--moss-dk);
+  color:var(--parch);border-radius:6px;padding:9mm 8mm;text-align:center;margin-bottom:6mm;}
+.header .sigil{font-size:28pt;color:var(--gold);}
+.header .eyebrow{font-size:9pt;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:2mm 0;text-transform:uppercase;}
+.header h1{font-size:19pt;color:#fff;margin:0 0 2mm;line-height:1.25;}
+.header p{font-size:9.7pt;color:var(--parch-dk);margin:1mm 0;}
+.header .tag{margin-top:3mm;font-size:8.7pt;color:#fff;border:1px solid var(--gold);display:inline-block;padding:1.3mm 5mm;border-radius:20px;}
+h2.sec{font-size:14pt;color:#fff;background:var(--moss);margin:6mm 0 3mm;padding:2.6mm 5mm;border-radius:5px;}
+h3.sub{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm;color:var(--moss-dk);
+  border-left:4px solid var(--gold);padding-left:3mm;}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;margin:2mm 0 4mm;}
+th,td{border:1px solid var(--line);padding:2.5mm 3mm;text-align:left;vertical-align:top;}
+th{background:var(--parch-dk);color:var(--moss-dk);font-weight:700;}
+td.fill{background:#fffef9;height:9mm;}
+.booth-no{color:#fff;font-weight:700;text-align:center;white-space:nowrap;font-size:8.5pt;}
+.n1{background:var(--b1);}.n2{background:var(--b2);}.n3{background:var(--b3);}.n4{background:var(--b4);}
+.n5{background:var(--b5);}.n6{background:var(--b6);}.n7{background:var(--b7);}.n8{background:var(--b8);}
+.pw{font-weight:800;color:var(--danger);}
+.story{background:var(--parch-dk);border-left:4px solid var(--gold);border-radius:3px;
+  padding:3.5mm 4.5mm;font-size:9.6pt;margin:2mm 0;}
+.warn{background:#fdf3ef;border-left:4px solid var(--danger);border-radius:3px;
+  padding:3mm 4mm;font-size:9.2pt;color:#7a3520;margin:3mm 0;}
+.reward{background:var(--moss);color:#fff;border-radius:4px;padding:3mm 4mm;font-size:9.4pt;margin:2mm 0;}
+.lockbar{background:var(--danger);color:#fff;text-align:center;font-weight:800;
+  padding:2.5mm;border-radius:5px;margin-bottom:5mm;font-size:10pt;letter-spacing:.05em;}
+.ans{background:#fdf3ef;border:1.5px solid var(--danger);border-radius:4px;
+  padding:2mm 3mm;color:var(--danger);font-weight:800;display:inline-block;}
+.steps{list-style:none;padding:0;margin:2mm 0;}
+.steps li{display:flex;gap:3mm;margin-bottom:2.5mm;align-items:flex-start;}
+.steps li .num{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:var(--moss);
+  color:#fff;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center;}
+.steps li .tx{font-size:9.7pt;padding-top:.5mm;}
+.foot{margin-top:7mm;font-size:8.3pt;color:#7a6e54;border-top:1px solid var(--line);
+  padding-top:3mm;line-height:1.5;}
+.no-print{}
+@media print{
+  body{background:#fff;padding:0;}.page{margin:0;box-shadow:none;}
+  @page{size:A4;margin:12mm;}
+  .no-print{display:none !important;}
+}
+</style></head>
+<body><div class="lockbar">🔒 운영자 전용 · 학생 배포 금지</div><div class="header"><div class="sigil">🔒</div><p class="eyebrow">ROOM SETUP · 1단계 설계</p><h1>부스별 설치도</h1><p>8부스 문제·정답·트리거 한눈에</p><p class="tag">v0.1 · 운영자 전용</p></div><div class="page"><div style="text-align:center;margin:3mm 0"><span class="booth-no n1" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">1부</span>→<span class="booth-no n2" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">2부</span>→<span class="booth-no n3" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">3부</span>→<span class="booth-no n4" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">4부</span>→<span class="booth-no n5" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">5부</span>→<span class="booth-no n6" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">6부</span>→<span class="booth-no n7" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">7부</span>→<span class="booth-no n8" style="padding:1.5mm 3mm;border-radius:4px;margin:1mm;display:inline-block">8부</span></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n1" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">1부 · 광명동굴의 숨겨진 보물 <span style="font-weight:400">(협동조합)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 선언문 속 '협력·공동·연대' 빈도 → 1차방정식 계수로 비밀번호 도출<br><b>🔒 정답</b> — <span class="ans">357</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 1부 도장 획득 → 2부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n2" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">2부 · 밤일마을 친환경 레스토랑 <span style="font-weight:400">(마을기업·로컬푸드)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 부피·무게 비례식(1kg=1000g)으로 탄소 최소 재료량 계산<br><b>🔒 정답</b> — <span class="ans">1245</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 2부 도장 획득 → 3부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n3" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">3부 · 도덕산 캠핑장 그린 에코존 <span style="font-weight:400">(공정무역·환경)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 거울 좌우반전 대칭 수열 규칙 → 텐트 고정 핀 개수<br><b>🔒 정답</b> — <span class="ans">0852</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 3부 도장 획득 → 4부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n4" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">4부 · 광명역 스마트 물류센터 <span style="font-weight:400">(자활기업)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 한붓그리기(모든 정거장 1회 통과) 경로 위 숫자들의 평균값<br><b>🔒 정답</b> — <span class="ans">710</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 4부 도장 획득 → 5부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n5" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">5부 · 전통시장의 상생 경제 <span style="font-weight:400">(사회적기업)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 페이크 뉴스 문해력 필터링 + 킹(K)카드 수식만으로 계산<br><b>🔒 정답</b> — <span class="ans">1473</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 5부 도장 획득 → 6부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n6" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">6부 · 안양천 기후대응 숲 <span style="font-weight:400">(ESG·탄소중립)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 오일러 다면체 정리(V−E+F=2)로 입체도형 요소 조합<br><b>🔒 정답</b> — <span class="ans">5555</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 6부 도장 획득 → 7부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n7" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">7부 · 충현박물관의 선비 정신 <span style="font-weight:400">(대동법(역사 상생))</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 스키테일 암호봉 + 한자 행정구역 기호 뒤 숫자 매칭<br><b>🔒 정답</b> — <span class="ans">1920</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 7부 도장 획득 → 8부로 이동</div></div><div style="border:1.5px solid var(--line);border-radius:5px;margin:3mm 0;overflow:hidden"><div class="booth-no n8" style="padding:2.5mm 4mm;text-align:left;font-size:10pt">8부 · 자라라 센터의 미래 <span style="font-weight:400">(글로벌·공유경제)</span></div><div style="padding:3mm 4mm;font-size:9.4pt"><b>① 설치 문제</b> — 7개 도장 → 체크섬 게이트 → 최종 마스터 코드<br><b>🔒 정답</b> — <span class="ans">체크섬 S=97 → 최종코드 2026</span><br><b>⚙ 교구</b> — (06 자료준비 체크리스트 참조)<br><b>🔓 다음 트리거</b> — 7개 도장 체크섬 통과 → 상생의 문 개방</div></div><div class="warn">🔒 이 문서는 모든 정답을 포함합니다. <b>학생 배포 금지.</b> 최종: 7부스 자릿수합 합계 S=97 도달 시 금고 활성화 → 서사 최종코드 <b>2026</b> 입력.</div><p class="foot">검증 범위 — 광명 소셜 이코노미 헌터즈 설계서 v0.1 기반 <b>3층 인스턴스 · 운영자</b> 산출물. 추정된 전이(Gentner 게이트) — 수학 1사례에서 확장, 8부스 사회판 미검증. 실제 체감 난이도·시간·안전은 파일럿에서 측정·보정하며, 현장 판단이 항상 우선합니다.</p></div></body></html>
